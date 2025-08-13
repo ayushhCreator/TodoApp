@@ -73,3 +73,9 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Miscellaneous
+.DEVELOPMENT_GUIDE.md
+.LOGO_GUIDE.md
+.PROJECT_SUMMARY.md
+.TESTING_GUIDE.md
